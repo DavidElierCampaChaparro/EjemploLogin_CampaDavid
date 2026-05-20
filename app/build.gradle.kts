@@ -43,6 +43,9 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.navigation.runtime.ktx)
 
+    implementation(libs.firebase.firestore)
+    implementation(libs.coil)
+
     implementation(libs.firebase.auth)
     implementation(libs.androidx.navigation.compose)
 

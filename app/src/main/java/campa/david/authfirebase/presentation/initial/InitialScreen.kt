@@ -79,7 +79,7 @@ fun InitialScreen(navigateToLogin:() -> Unit={}, navigateToSignUp:() -> Unit={})
                 .padding(horizontal = 32.dp),
             colors = ButtonDefaults.buttonColors(containerColor = Green)
         ) {
-            Text(text = "Sign up for free", color = Black)
+            Text(text = "Sign up for free", color = Black, )
         }
         Spacer(modifier = Modifier.height(8.dp))
         CustomButton(Modifier.clickable{}, painterResource(id = R.drawable.google), "Google")

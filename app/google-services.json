@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "890458801701",
+    "project_id": "ejemplologin-61ef9",
+    "storage_bucket": "ejemplologin-61ef9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890458801701:android:2c53d4bc399c9a23eb21cc",
+        "android_client_info": {
+          "package_name": "campa.david.authfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCrnYM7OaxH4vIWSwvFlBFdcrkG-7iPvI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
